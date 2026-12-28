@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Idea: one copper wire runs through the whole opening, bent into words. It spells 1951, then BOWL, ICE and AIR beside the places this shop wired, and each photo lights when the wire arrives.
+Motion verb: wire.
+Signature moment: the camera pulls back and the single wire turns out to be one line diagram, six jobs on one run. That diagram is the menu.
+Material: bare copper, filament light, deep blue enamel.
+Fonts: Oxanium for signs, Public Sans for reading.
+Color strategy: deep blue carries the page, copper carries the wire, light is the reward.
+Palette: blue oklch(0.27 0.10 262), copper oklch(0.68 0.13 50), lamp oklch(0.95 0.06 85), panel oklch(0.88 0.018 245), ink oklch(0.20 0.05 262).
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J &amp; M Electric, Inc. | Commercial and industrial electricians, Moses Lake, WA</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Commercial and industrial electrical contractors in Moses Lake, serving Eastern Washington since 1951. Lighting, motor control, panels and 24 hour emergency service. Call (509) 765-8614.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://foresight-productions.github.io/fp-demo-jmelectric/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="J &amp; M Electric, Inc., Moses Lake">
+<meta property="og:description" content="Serving Eastern Washington since 1951. Commercial and industrial electrical contractors.">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-jmelectric/">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-jmelectric/assets/og.jpg">
+<meta property="og:image:alt" content="A glowing copper wire bent into words beside photos of six jobs">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="J &amp; M Electric, Inc., Moses Lake">
+<meta name="twitter:description" content="Serving Eastern Washington since 1951.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-jmelectric/assets/og.jpg">
+<meta name="theme-color" content="#0b2150">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('cine');document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;700&family=Public+Sans:wght@400;600;700&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"J & M Electric, Inc.","telephone":"+1-509-765-8614","faxNumber":"+1-509-766-9939","url":"http://jandmelectric.net/","foundingDate":"1951","address":{"@type":"PostalAddress","streetAddress":"500 South Lasco Lane","addressLocality":"Moses Lake","addressRegion":"WA","postalCode":"98837","addressCountry":"US"},"areaServed":"Eastern Washington"}</script>
+<style>
+@font-face{font-family:OF;src:local("Arial");size-adjust:104%}
+:root{--blue:oklch(.27 .10 262);--deep:oklch(.20 .075 262);--copper:oklch(.68 .13 50);--lamp:oklch(.95 .06 85);--panel:oklch(.88 .018 245);--ink:oklch(.20 .05 262);--pale:oklch(.95 .012 250);--mist:oklch(.84 .035 255);--nav:68px;--pad:clamp(20px,4.6vw,76px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:var(--nav)}
+body{margin:0;background:var(--blue);color:var(--pale);font:400 18px/1.55 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:Oxanium,OF,sans-serif;font-weight:700;line-height:1.03;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,76px)}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 24px;border:0;border-radius:27px;background:var(--copper);color:var(--ink);font-weight:700;text-decoration:none;transition:background-color .2s}
+.btn:hover{background:var(--lamp)}.btn.dk{background:var(--ink);color:var(--pale)}.btn.dk:hover{background:var(--blue)}
+.call{display:inline-flex;align-items:center;min-height:54px;font-weight:700;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--copper)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#nav{position:fixed;z-index:30;inset:0 0 auto;height:var(--nav);background:var(--blue);display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad)}
+#nav .logo{display:flex;align-items:center;min-height:48px}#nav .logo img{width:157px;height:44px;border-radius:5px}
+.nav-links{display:flex;gap:32px;align-items:center}.nav-links a{text-decoration:none;font-weight:600;font-size:16px;min-height:44px;display:inline-flex;align-items:center}.nav-links a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px;text-decoration-color:var(--copper)}
+.nav-toggle{display:none;width:48px;height:48px;border:0;background:none;padding:12px;position:relative;z-index:2;margin-right:-12px}.nav-toggle i{display:block;height:2px;background:var(--pale);margin:6px 0;transition:transform .25s}
+/* the wire: static pictures first, one canvas when motion is on */
+.word{display:block;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.word .g{stroke:var(--lamp);stroke-width:8}.word .j{stroke:var(--copper);stroke-width:3}
+.run{padding:calc(var(--nav) + 24px) var(--pad) 60px;position:relative}
+.hero h1{font-size:clamp(39px,5.4vw,86px)}.hero .lead{font-size:clamp(18px,1.5vw,22px);max-width:34em;color:var(--mist)}p{text-wrap:pretty}
+.hero .word{width:min(100%,560px);margin:26px 0}
+.acts{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;margin-top:18px}
+.jobs{display:grid;gap:56px 40px;margin-top:60px}@media(min-width:700px){.jobs{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}}
+.job .word{height:96px;margin-bottom:18px}.job .ph img{width:100%;max-width:562px;height:auto}
+.tx h2{font-size:clamp(30px,4.4vw,66px);margin:16px 0 8px}.tx p{max-width:31em;color:var(--mist)}
+.back,.hit,.wire,.pull{display:none}
+.back{min-height:54px;border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--copper)}
+.cine .run{height:320svh;padding:0}
+.cine .stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.cine .wire{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.cine .jobs{display:block;margin:0}.cine .stage .word{visibility:hidden;position:absolute;pointer-events:none;width:10px;height:10px}
+.cine .job .ph{position:absolute;left:0;top:0;transform-origin:0 0;opacity:0;visibility:hidden;z-index:1;will-change:transform}
+.cine .job .ph img{width:100%;height:100%;max-width:none;object-fit:cover}
+.cine .job .ph::after{content:"";position:absolute;inset:0;background:oklch(.17 .07 262);opacity:var(--dk,.86)}
+.cine .hero,.cine .tx,.cine .pull{position:absolute;z-index:3;left:var(--pad);right:var(--pad);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .22s,transform .22s,visibility 0s .22s}
+.cine .tx h2{margin-top:0}
+.cine .hero{top:calc(var(--nav) + 6svh);bottom:0}@media(max-width:768px){.cine .hero h1{font-size:clamp(34px,11.4vw,46px)}.cine .hero .low{top:var(--low,calc(142px + 9.5svh + min((100vw - 56px)/2.26,25svh)))}.cine .tx h2{font-size:33px}.cine .tx p,.cine .hero .lead{font-size:19px}}
+.cine .hero .low{position:absolute;left:0;right:0;top:var(--low,calc(88px + 5.5svh + min(100vw/2.4,40svh) + 6svh))}
+.cine .hero.on,.cine .tx.on,.cine .pull.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s .25s,transform .6s .25s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.cine .tx{top:var(--txy,60svh)}.cine .pull{display:block;top:var(--pully,80svh)}.pull h2{font-size:clamp(29px,3.5vw,54px)}.pull p{color:var(--mist)}
+.cine .job:nth-child(n+4) .tx:not(.on){display:none}.cine .job:nth-child(n+4) .tx.on{animation:up .6s .2s both cubic-bezier(.2,.8,.2,1)}@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.cine .picked .back{display:inline-flex;align-items:center}
+.cine .all .hit{display:block;position:absolute;z-index:4;border:0;background:none;border-radius:6px}
+.cine .hit:hover{background:oklch(.95 .06 85/.08)}
+/* what kind of building */
+.pan{background:var(--panel);color:var(--ink);padding:clamp(64px,6vw,92px) var(--pad)}.pan .in{max-width:1288px;margin:auto}.pan .hd p{margin-top:12px;max-width:34em}
+.kinds{margin-top:30px;display:grid}
+.kb{width:100%;min-height:60px;display:flex;align-items:center;gap:16px;border:0;background:none;padding:6px 0;text-align:left;font:700 clamp(25px,2.7vw,40px)/1.1 Oxanium,OF,sans-serif;letter-spacing:-.015em}
+.kb::after{content:"";flex:1;height:6px;border-radius:3px;background:linear-gradient(oklch(.50 .11 46),oklch(.80 .11 58) 40%,oklch(.60 .13 50));transform:scaleX(.16);transform-origin:0 50%;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.on .kb::after{transform:none}.kb:hover span{text-decoration:underline;text-decoration-color:oklch(.55 .14 48);text-decoration-thickness:4px;text-underline-offset:7px}.kb:focus-visible{outline-color:var(--blue)}
+.slab{background:var(--blue);color:var(--pale);border-radius:12px;padding:26px 20px 24px;margin:6px 0 18px;overflow:hidden}
+.lit{height:auto;width:min(100%,calc(var(--w)*var(--lw,.72px)));filter:drop-shadow(0 0 7px oklch(.70 .17 58/.75))}.lit .g{stroke:oklch(.80 .15 68);stroke-width:10}.lit .c{stroke:oklch(.97 .05 88);stroke-width:5.6}.lit .j{stroke-width:4.5}
+.slab h4{margin:20px 0 6px;font:700 clamp(25px,2.4vw,36px)/1.08 Oxanium,OF,sans-serif;letter-spacing:-.015em;text-wrap:balance}.slab .al{color:var(--mist);margin-top:8px;font-size:17px;line-height:1.45}
+fieldset{border:0;margin:20px 0 0;padding:0;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}legend{font-weight:700;padding:0;margin-bottom:6px}
+.ck{display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;align-items:center;min-height:52px;padding:5px 0;font-weight:400;font-size:16px;line-height:1.2;cursor:pointer}
+.ck input{appearance:none;-webkit-appearance:none;width:26px;height:26px;min-height:0;margin:0;padding:0;border:2px solid var(--mist);border-radius:5px;background:none;display:grid;place-items:center;cursor:pointer}.ck input::before{content:"";width:16px;height:16px;background:var(--ink);clip-path:polygon(12% 46%,0 60%,38% 96%,100% 20%,86% 7%,37% 67%);opacity:0}
+.ck input:checked{background:var(--lamp);border-color:var(--lamp)}.ck input:checked::before{opacity:1}.ck input:checked+span{font-weight:700}.ck:hover input{border-color:var(--lamp)}
+.go{margin-top:18px}
+@media(max-width:899px){.js .kinds li:not(.on) .slab,.js .kinds:not(.used) .slab{display:none}.js .kinds:not(.used) .kb::after{transform:scaleX(.16)}.kinds{overflow-anchor:none}}
+@media(min-width:900px){.js .kinds{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:repeat(6,auto) 1fr;margin-top:34px}.js .kinds li{display:contents}.js .kinds h3{grid-column:1;grid-row:var(--i)}.kb{min-height:74px}
+.js .slab{grid-column:2;grid-row:1/8;margin:0;padding:34px 48px 32px;min-height:650px}.js .kinds li:not(.on) .slab{display:none}.lit{--lw:.88px}.slab h4{margin-top:22px}.slab p{max-width:34em}.ck{font-size:18px}}
+.cine .on.new .lit{animation:wr .95s cubic-bezier(.4,.1,.3,1) both}@keyframes wr{from{clip-path:inset(-20% 100% -20% -20%)}to{clip-path:inset(-20% -20% -20% -20%)}}
+/* the lights are out */
+.out{background:var(--deep);padding:clamp(64px,8vw,110px) var(--pad)}
+.out .in{max-width:1240px;margin:auto;display:grid;gap:18px}.out .num{font:700 clamp(41px,8.6vw,136px)/1 Oxanium,OF,sans-serif;letter-spacing:-.03em;color:var(--lamp);text-decoration:none;white-space:nowrap;min-height:44px;display:inline-block}.out .num:hover{color:var(--copper)}.out p{color:var(--mist);max-width:34em}
+/* the shop */
+.shop{background:var(--pale);color:var(--ink);padding:clamp(72px,9vw,130px) var(--pad)}.shop .in{max-width:1240px;margin:auto;display:grid;gap:34px}
+.shop p{max-width:34em}.shop p+p{margin-top:16px}.shop blockquote{margin:0;font:500 clamp(24px,2.5vw,36px)/1.25 Oxanium,OF,sans-serif;text-wrap:pretty}
+.shop figure{margin:0;max-width:562px}.shop figcaption{font-size:16px;margin-top:10px}.shop img{width:100%;height:auto}
+@media(min-width:900px){.shop .in{grid-template-columns:minmax(0,1fr) minmax(0,562px);gap:50px 80px}.shop h2,.shop blockquote{grid-column:1/-1}.shop blockquote{max-width:26em}}
+/* ask */
+.ask{background:var(--copper);color:var(--ink);padding:clamp(72px,9vw,130px) var(--pad) clamp(60px,7vw,100px)}.ask .in{max-width:1240px;margin:auto;display:grid;gap:34px}
+.ask .ph2{font:700 clamp(32px,4vw,60px)/1.1 Oxanium,OF,sans-serif;white-space:nowrap;min-height:44px;display:inline-block;margin:14px 0 6px;text-decoration-thickness:3px;text-underline-offset:8px}
+form{display:grid;gap:16px}label{display:grid;gap:6px;font-weight:700}input,textarea{font:400 18px/1.4 "Public Sans",sans-serif;color:var(--ink);background:var(--pale);border:2px solid var(--ink);border-radius:8px;padding:12px 14px;min-height:54px;width:100%}textarea{min-height:104px}
+.ask :focus-visible{outline-color:var(--ink)}.said{font-weight:700;min-height:1.5em}
+@media(min-width:900px){.ask .in{grid-template-columns:1fr 1fr;gap:80px}}
+footer{background:var(--deep);padding:30px var(--pad) 40px;display:flex;flex-wrap:wrap;gap:8px 36px;font-size:16px;color:var(--mist)}
+.bar{display:none}
+@media(max-width:768px){
+ :root{--nav:58px}#nav .logo img{width:132px;height:37px}.nav-toggle{display:block}
+ .nav-links{position:fixed;inset:0;background:var(--blue);flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:0 var(--pad);opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}.nav-links a{font:700 34px/1.2 Oxanium,OF,sans-serif;min-height:56px}
+ #nav.on .nav-links{opacity:1;visibility:visible;transition:opacity .2s}#nav .logo{position:relative;z-index:2}
+ #nav.on .nav-toggle i:first-child{transform:translateY(8px) rotate(45deg)}#nav.on .nav-toggle i:nth-child(2){transform:scaleX(0)}#nav.on .nav-toggle i:last-child{transform:translateY(-8px) rotate(-45deg)}
+ .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;z-index:20;inset:auto 0 0;background:var(--copper);color:var(--ink);transform:translateY(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.3,1)}.bar.on{transform:none;visibility:visible}.bar a{min-height:58px;display:flex;align-items:center;justify-content:center;font-weight:700;text-decoration:none}.bar a+a{border-left:1px solid oklch(.2 .05 262/.4)}
+ .btn.sm{padding:10px 18px}footer{padding-bottom:90px}
+}
+@media(min-width:900px){.cine .tx{left:var(--txx,52vw);right:var(--pad)}.cine .tx .acts{margin-top:26px}.cine .job:first-child .tx.on{transition-delay:.45s,.45s,0s}.cine .tx p{font-size:20px}}
+</style>
+</head>
+<body>
+<header id="nav"><a class="logo" href="#top" aria-label="J and M Electric, back to top"><img src="assets/plate.webp" width="364" height="102" alt="J&amp;M Electric, Inc., Electrical Contractors"></a>
+ <nav class="nav-links" id="links"><a href="#jobs">Jobs</a><a href="#panel">Your building</a><a href="#shop">The shop</a><a href="#ask">Contact</a><a href="tel:+15097658614">(509) 765-8614</a></nav>
+ <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
+</header>
+<main id="top">
+<section class="run" id="jobs"><div class="stage">
+ <div class="hero on"><h1>Serving Eastern Washington since <span class="vh">1951</span></h1><svg class="word" viewBox="-10 -10 246 120" style="--w:246" aria-hidden="true"><path class="g" d="M14 100 14 0 0 14 14 0 14 100"/><path class="j" d="M14 100 48 100"/><path class="g" d="M48 100 84 100 100 84 100 16 84 0 56 0 40 16 40 38 54 52 100 52 100 84 84 100"/><path class="j" d="M84 100 126 84"/><path class="g" d="M126 84 142 100 170 100 186 84 186 60 172 46 126 46 126 0 182 0 126 0 126 46 172 46 186 60 186 84 170 100"/><path class="j" d="M170 100 226 100"/><path class="g" d="M226 100 226 0 212 14 226 0 226 100"/></svg>
+  <div class="low"><p class="lead">Commercial and industrial electrical contractors in Moses Lake.</p><div class="acts"><a class="btn" href="#panel">Start a project</a><a class="call" href="tel:+15097658614">(509) 765-8614</a></div></div></div>
+ <div class="jobs">
+<article class="job" data-k="bowl"><svg class="word" viewBox="-10 -10 348 120" style="--w:348" aria-hidden="true"><path class="g" d="M0 100 0 0 44 0 60 16 60 36 46 50 0 50 46 50 60 64 60 84 44 100 0 100"/><path class="j" d="M0 100 102 100"/><path class="g" d="M102 100 86 84 86 16 102 0 130 0 146 16 146 84 130 100 102 100"/><path class="j" d="M102 100 172 86"/><path class="g" d="M172 86 172 0 172 86 186 100 197 100 211 86 211 40 211 86 225 100 236 100 250 86 250 0 250 86"/><path class="j" d="M250 86 276 100"/><path class="g" d="M276 100 276 0 276 100 328 100"/></svg><picture class="ph"><source srcset="assets/bowl.avif" type="image/avif"><img src="assets/bowl.webp" width="562" height="327" alt="Lake Bowl entrance shaped like a giant bowling pin"></picture><div class="tx"><h2>Lake Bowl</h2><p>The Lake Bowl and Papa&#39;s office addition.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need work on a building like Lake Bowl">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="Lake Bowl"></button></article>
+<article class="job" data-k="rink"><svg class="word" viewBox="-10 -10 184 120" style="--w:184" aria-hidden="true"><path class="g" d="M0 100 0 0 0 100"/><path class="j" d="M0 100 42 100"/><path class="g" d="M42 100 26 84 26 16 42 0 68 0 84 16 68 0 42 0 26 16 26 84 42 100 68 100 84 84"/><path class="j" d="M84 84 110 100"/><path class="g" d="M110 100 110 50 152 50 110 50 110 0 164 0 110 0 110 100 164 100"/></svg><picture class="ph"><source srcset="assets/rink.avif" type="image/avif"><img src="assets/rink.webp" width="562" height="327" alt="Open-air ice rink under a long arched roof hung with lights"></picture><div class="tx"><h2>Moses Lake ice rink</h2><p>Design and build for the city. Two-level lighting over the rink, plus power for the electric chiller, the pumps and the Zamboni building.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need lighting or power for a public facility">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="Moses Lake ice rink"></button></article>
+<article class="job" data-k="norco"><svg class="word" viewBox="-10 -10 192 120" style="--w:192" aria-hidden="true"><path class="g" d="M0 100 0 16 16 0 44 0 60 16 60 58 0 58 60 58 60 100"/><path class="j" d="M60 100 86 100"/><path class="g" d="M86 100 86 0 86 100"/><path class="j" d="M86 100 112 100"/><path class="g" d="M112 100 112 0 156 0 172 16 172 38 158 52 112 52 148 52 172 78 172 100"/></svg><picture class="ph"><source srcset="assets/norco.avif" type="image/avif"><img src="assets/norco.webp" width="562" height="327" alt="White Norco tank and tall separation tower with yellow stairs"></picture><div class="tx"><h2>Norco air separation unit</h2><p>Conduit above and below ground, power and control conductors, and the equipment for one 3,000 horsepower motor and one of 8,000.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need industrial power and motor work">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="Norco air separation unit"></button></article>
+<article class="job" data-k="fedex"><svg class="word" viewBox="-10 -10 274 120" style="--w:274" aria-hidden="true"><path class="g" d="M0 84 16 100 42 100 58 84 58 64 44 50 14 50 0 36 0 16 16 0 42 0 58 16 42 0 16 0 0 16 0 36 14 50 44 50 58 64 58 84 42 100"/><path class="j" d="M42 100 84 100"/><path class="g" d="M84 100 84 0 84 50 144 50 144 0 144 100"/><path class="j" d="M144 100 170 100"/><path class="g" d="M170 100 170 0 170 100"/><path class="j" d="M170 100 196 100"/><path class="g" d="M196 100 196 0 238 0 254 16 254 40 240 54 196 54 196 100"/></svg><picture class="ph"><source srcset="assets/fedex.avif" type="image/avif"><img src="assets/fedex.webp" width="562" height="327" alt="Warehouse with rows of ceiling lights over new conveyors"></picture><div class="tx"><h2>FedEx Ground</h2><p>The Moses Lake distribution center, photographed during the job.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need electrical work in a warehouse">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="FedEx Ground"></button></article>
+<article class="job" data-k="lift"><svg class="word" viewBox="-10 -10 260 120" style="--w:260" aria-hidden="true"><path class="g" d="M0 100 0 0 0 100 52 100"/><path class="j" d="M52 100 78 100"/><path class="g" d="M78 100 78 0 78 100"/><path class="j" d="M78 100 104 100"/><path class="g" d="M104 100 104 50 144 50 104 50 104 0 154 0 104 0 104 100"/><path class="j" d="M104 100 210 100"/><path class="g" d="M210 100 210 0 180 0 240 0 210 0 210 100"/></svg><picture class="ph"><source srcset="assets/lift.avif" type="image/avif"><img src="assets/lift.webp" width="562" height="327" alt="Pump motors and red valves down in a concrete vault"></picture><div class="tx"><h2>Tana lift station</h2><p>Electrical work on the lift station replacement.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need electrical work on a pump or lift station">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="Tana lift station"></button></article>
+<article class="job" data-k="chemicon"><svg class="word" viewBox="-10 -10 332 120" style="--w:332" aria-hidden="true"><path class="g" d="M0 100 0 0 0 50 60 50 60 0 60 100"/><path class="j" d="M60 100 86 100"/><path class="g" d="M86 100 86 50 128 50 86 50 86 0 140 0 86 0 86 100 140 100"/><path class="j" d="M140 100 166 100"/><path class="g" d="M166 100 166 16 182 0 210 0 226 16 226 58 166 58 226 58 226 100"/><path class="j" d="M226 100 282 100"/><path class="g" d="M282 100 282 0 252 0 312 0 282 0 282 100"/></svg><picture class="ph"><source srcset="assets/chemicon.avif" type="image/avif"><img src="assets/chemicon.webp" width="562" height="327" alt="Tall gray Chemi-Con Materials plant in Moses Lake"></picture><div class="tx"><h2>Chemi-Con Materials</h2><p>A customer since 1990: maintenance, installation and heat trace.</p><div class="acts"><a class="btn sm" href="#ask" data-ask="We need plant maintenance">Ask about work like this</a><button class="back" type="button">See all six</button></div></div><button class="hit" type="button" aria-label="Chemi-Con Materials"></button></article>
+ </div>
+ <div class="pull"><h2>One of these like yours?</h2><p>Six jobs on one wire. Tap one.</p></div>
+ <canvas class="wire" aria-hidden="true"></canvas>
+</div></section>
+
+<section class="pan" id="panel"><div class="in">
+ <div class="hd"><h2>What kind of building is it?</h2><p>Pick yours. See a job like it, then check off what you need. It all goes into your message.</p></div>
+ <ol class="kinds"><li class="on" data-m="a plant or processing building" style="--i:1"><h3><button type="button" class="kb" aria-expanded="true" aria-controls="k0"><span>Plant or processing</span></button></h3>
+ <div class="slab" id="k0"><svg class="word lit" viewBox="-10 -10 412 120" style="--w:412" aria-hidden="true"><path class="j" d="M-400 100 16 100"/><path class="g" d="M16 100 0 84 0 16 16 0 44 0 60 16 44 0 16 0 0 16 0 84 16 100 44 100 60 84 60 54 38 54 60 54 60 100"/><path class="j" d="M60 100 86 100"/><path class="g" d="M86 100 86 0 86 100 138 100"/><path class="j" d="M138 100 164 100"/><path class="g" d="M164 100 164 16 180 0 208 0 224 16 224 58 164 58 224 58 224 100"/><path class="j" d="M224 100 250 84"/><path class="g" d="M250 84 266 100 292 100 308 84 308 64 294 50 264 50 250 36 250 16 266 0 292 0 308 16 292 0 266 0 250 16 250 36 264 50 294 50 308 64 308 84 292 100"/><path class="j" d="M292 100 334 84"/><path class="g" d="M334 84 350 100 376 100 392 84 392 64 378 50 348 50 334 36 334 16 350 0 376 0 392 16 376 0 350 0 334 16 334 36 348 50 378 50 392 64 392 84 376 100"/><path class="c" d="M16 100 0 84 0 16 16 0 44 0 60 16 44 0 16 0 0 16 0 84 16 100 44 100 60 84 60 54 38 54 60 54 60 100"/><path class="c" d="M86 100 86 0 86 100 138 100"/><path class="c" d="M164 100 164 16 180 0 208 0 224 16 224 58 164 58 224 58 224 100"/><path class="c" d="M250 84 266 100 292 100 308 84 308 64 294 50 264 50 250 36 250 16 266 0 292 0 308 16 292 0 266 0 250 16 250 36 264 50 294 50 308 64 308 84 292 100"/><path class="c" d="M334 84 350 100 376 100 392 84 392 64 378 50 348 50 334 36 334 16 350 0 376 0 392 16 376 0 350 0 334 16 334 36 348 50 378 50 392 64 392 84 376 100"/></svg><div class="jb"><h4>Guardian Fiberglass</h4><p>All the process area lighting in a 500,000 square foot plant in Moses Lake: over four hundred fixtures.</p><p class="al">Also Simplot, Norco, Chemi-Con Materials, Eka Chemicals and Basic American Foods.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Lighting"><span>Lighting</span></label><label class="ck"><input type="checkbox" value="Motor control"><span>Motor control</span></label><label class="ck"><input type="checkbox" value="Explosion proof work"><span>Explosion proof work</span></label><label class="ck"><input type="checkbox" value="Panel or switchboard"><span>Panel or switchboard</span></label><label class="ck"><input type="checkbox" value="Maintenance and repair"><span>Maintenance and repair</span></label><label class="ck"><input type="checkbox" value="Power quality"><span>Power quality</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+<li data-m="a warehouse or shop" style="--i:2"><h3><button type="button" class="kb" aria-expanded="false" aria-controls="k1"><span>Warehouse or shop</span></button></h3>
+ <div class="slab" id="k1"><svg class="word lit" viewBox="-10 -10 334 120" style="--w:334" aria-hidden="true"><path class="j" d="M-400 100 0 84"/><path class="g" d="M0 84 16 100 42 100 58 84 58 64 44 50 14 50 0 36 0 16 16 0 42 0 58 16 42 0 16 0 0 16 0 36 14 50 44 50 58 64 58 84 42 100"/><path class="j" d="M42 100 84 100"/><path class="g" d="M84 100 84 0 84 50 144 50 144 0 144 100"/><path class="j" d="M144 100 186 100"/><path class="g" d="M186 100 170 84 170 16 186 0 214 0 230 16 230 84 214 100 186 100"/><path class="j" d="M186 100 256 100"/><path class="g" d="M256 100 256 0 298 0 314 16 314 40 300 54 256 54 256 100"/><path class="c" d="M0 84 16 100 42 100 58 84 58 64 44 50 14 50 0 36 0 16 16 0 42 0 58 16 42 0 16 0 0 16 0 36 14 50 44 50 58 64 58 84 42 100"/><path class="c" d="M84 100 84 0 84 50 144 50 144 0 144 100"/><path class="c" d="M186 100 170 84 170 16 186 0 214 0 230 16 230 84 214 100 186 100"/><path class="c" d="M256 100 256 0 298 0 314 16 314 40 300 54 256 54 256 100"/></svg><div class="jb"><h4>Central Machinery Sales</h4><p>New building wiring for 30,000 square feet of offices, warehouse and repair shop in Moses Lake.</p><p class="al">Also the FedEx Ground distribution center and a haypress for Courtright Enterprises.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Warehouse lighting"><span>Warehouse lighting</span></label><label class="ck"><input type="checkbox" value="New building wiring"><span>New building wiring</span></label><label class="ck"><input type="checkbox" value="Extra circuits"><span>Extra circuits</span></label><label class="ck"><input type="checkbox" value="Panel replacement"><span>Panel replacement</span></label><label class="ck"><input type="checkbox" value="Parking lot lighting"><span>Parking lot lighting</span></label><label class="ck"><input type="checkbox" value="Data and fiber conduit"><span>Data and fiber conduit</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+<li data-m="a school or college" style="--i:3"><h3><button type="button" class="kb" aria-expanded="false" aria-controls="k2"><span>School or college</span></button></h3>
+ <div class="slab" id="k2"><svg class="word lit" viewBox="-10 -10 566 120" style="--w:566" aria-hidden="true"><path class="j" d="M-400 100 16 100"/><path class="g" d="M16 100 0 84 0 16 16 0 42 0 58 16 42 0 16 0 0 16 0 84 16 100 42 100 58 84"/><path class="j" d="M58 84 100 100"/><path class="g" d="M100 100 84 84 84 16 100 0 128 0 144 16 144 84 128 100 100 100"/><path class="j" d="M100 100 170 100"/><path class="g" d="M170 100 170 0 170 100 222 100"/><path class="j" d="M222 100 248 100"/><path class="g" d="M248 100 248 0 248 100 300 100"/><path class="j" d="M300 100 326 100"/><path class="g" d="M326 100 326 50 368 50 326 50 326 0 380 0 326 0 326 100 380 100"/><path class="j" d="M380 100 422 100"/><path class="g" d="M422 100 406 84 406 16 422 0 450 0 466 16 450 0 422 0 406 16 406 84 422 100 450 100 466 84 466 54 444 54 466 54 466 100"/><path class="j" d="M466 100 492 100"/><path class="g" d="M492 100 492 50 534 50 492 50 492 0 546 0 492 0 492 100 546 100"/><path class="c" d="M16 100 0 84 0 16 16 0 42 0 58 16 42 0 16 0 0 16 0 84 16 100 42 100 58 84"/><path class="c" d="M100 100 84 84 84 16 100 0 128 0 144 16 144 84 128 100 100 100"/><path class="c" d="M170 100 170 0 170 100 222 100"/><path class="c" d="M248 100 248 0 248 100 300 100"/><path class="c" d="M326 100 326 50 368 50 326 50 326 0 380 0 326 0 326 100 380 100"/><path class="c" d="M422 100 406 84 406 16 422 0 450 0 466 16 450 0 422 0 406 16 406 84 422 100 450 100 466 84 466 54 444 54 466 54 466 100"/><path class="c" d="M492 100 492 50 534 50 492 50 492 0 546 0 492 0 492 100 546 100"/></svg><div class="jb"><h4>Big Bend Community College</h4><p>A lighting retrofit with dimmable fixtures, and a generator set to keep the lights on in an emergency.</p><p class="al">Also various projects for the Moses Lake School District.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Efficient lighting"><span>Efficient lighting</span></label><label class="ck"><input type="checkbox" value="Backup generator"><span>Backup generator</span></label><label class="ck"><input type="checkbox" value="Fire and security wiring"><span>Fire and security wiring</span></label><label class="ck"><input type="checkbox" value="Electronic door readers"><span>Electronic door readers</span></label><label class="ck"><input type="checkbox" value="Data and fiber conduit"><span>Data and fiber conduit</span></label><label class="ck"><input type="checkbox" value="Temperature controls"><span>Temperature controls</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+<li data-m="a public building" style="--i:4"><h3><button type="button" class="kb" aria-expanded="false" aria-controls="k3"><span>Public building</span></button></h3>
+ <div class="slab" id="k3"><svg class="word lit" viewBox="-10 -10 278 120" style="--w:278" aria-hidden="true"><path class="j" d="M-400 100 0 100"/><path class="g" d="M0 100 0 0 44 0 60 16 60 38 46 52 0 52 36 52 60 78 60 100"/><path class="j" d="M60 100 86 100"/><path class="g" d="M86 100 86 0 86 100"/><path class="j" d="M86 100 112 100"/><path class="g" d="M112 100 112 0 120 0 166 100 174 100 174 0 174 100"/><path class="j" d="M174 100 200 100"/><path class="g" d="M200 100 200 0 200 50 216 50 258 0 216 50 258 100"/><path class="c" d="M0 100 0 0 44 0 60 16 60 38 46 52 0 52 36 52 60 78 60 100"/><path class="c" d="M86 100 86 0 86 100"/><path class="c" d="M112 100 112 0 120 0 166 100 174 100 174 0 174 100"/><path class="c" d="M200 100 200 0 200 50 216 50 258 0 216 50 258 100"/></svg><div class="jb"><h4>City of Moses Lake ice rink</h4><p>Design and build for the city: two levels of lighting over the rink and power for the electric chiller.</p><p class="al">Also a three-story office remodel for the USBR.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Lighting"><span>Lighting</span></label><label class="ck"><input type="checkbox" value="Parking lot lighting"><span>Parking lot lighting</span></label><label class="ck"><input type="checkbox" value="Backup power"><span>Backup power</span></label><label class="ck"><input type="checkbox" value="Security wiring"><span>Security wiring</span></label><label class="ck"><input type="checkbox" value="Code corrections"><span>Code corrections</span></label><label class="ck"><input type="checkbox" value="Energy audit"><span>Energy audit</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+<li data-m="a dam or utility" style="--i:5"><h3><button type="button" class="kb" aria-expanded="false" aria-controls="k4"><span>Dam or utility</span></button></h3>
+ <div class="slab" id="k4"><svg class="word lit" viewBox="-10 -10 348 120" style="--w:348" aria-hidden="true"><path class="j" d="M-400 100 0 100"/><path class="g" d="M0 100 0 0 42 0 60 18 60 82 42 100 0 100"/><path class="j" d="M0 100 86 100"/><path class="g" d="M86 100 86 16 102 0 130 0 146 16 146 58 86 58 146 58 146 100"/><path class="j" d="M146 100 172 100"/><path class="g" d="M172 100 172 0 180 0 208 46 236 0 244 0 244 100"/><path class="j" d="M244 100 270 84"/><path class="g" d="M270 84 286 100 312 100 328 84 328 64 314 50 284 50 270 36 270 16 286 0 312 0 328 16 312 0 286 0 270 16 270 36 284 50 314 50 328 64 328 84 312 100"/><path class="c" d="M0 100 0 0 42 0 60 18 60 82 42 100 0 100"/><path class="c" d="M86 100 86 16 102 0 130 0 146 16 146 58 86 58 146 58 146 100"/><path class="c" d="M172 100 172 0 180 0 208 46 236 0 244 0 244 100"/><path class="c" d="M270 84 286 100 312 100 328 84 328 64 314 50 284 50 270 36 270 16 286 0 312 0 328 16 312 0 286 0 270 16 270 36 284 50 314 50 328 64 328 84 312 100"/></svg><div class="jb"><h4>Grand Coulee, Chief Joseph and Priest Rapids</h4><p>Extensive work at all three dams.</p><p class="al">Also the Tana lift station replacement.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Motor control"><span>Motor control</span></label><label class="ck"><input type="checkbox" value="Medium voltage cabling"><span>Medium voltage cabling</span></label><label class="ck"><input type="checkbox" value="Generators"><span>Generators</span></label><label class="ck"><input type="checkbox" value="DC power plant"><span>DC power plant</span></label><label class="ck"><input type="checkbox" value="Power factor correction"><span>Power factor correction</span></label><label class="ck"><input type="checkbox" value="Troubleshooting and repair"><span>Troubleshooting and repair</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+<li data-m="a business or office" style="--i:6"><h3><button type="button" class="kb" aria-expanded="false" aria-controls="k5"><span>Business or office</span></button></h3>
+ <div class="slab" id="k5"><svg class="word lit" viewBox="-10 -10 422 120" style="--w:422" aria-hidden="true"><path class="j" d="M-400 100 16 100"/><path class="g" d="M16 100 0 84 0 16 16 0 44 0 60 16 60 84 44 100 16 100"/><path class="j" d="M16 100 86 100"/><path class="g" d="M86 100 86 50 126 50 86 50 86 0 136 0 86 0 86 100"/><path class="j" d="M86 100 162 100"/><path class="g" d="M162 100 162 50 202 50 162 50 162 0 212 0 162 0 162 100"/><path class="j" d="M162 100 238 100"/><path class="g" d="M238 100 238 0 238 100"/><path class="j" d="M238 100 280 100"/><path class="g" d="M280 100 264 84 264 16 280 0 306 0 322 16 306 0 280 0 264 16 264 84 280 100 306 100 322 84"/><path class="j" d="M322 84 348 100"/><path class="g" d="M348 100 348 50 390 50 348 50 348 0 402 0 348 0 348 100 402 100"/><path class="c" d="M16 100 0 84 0 16 16 0 44 0 60 16 60 84 44 100 16 100"/><path class="c" d="M86 100 86 50 126 50 86 50 86 0 136 0 86 0 86 100"/><path class="c" d="M162 100 162 50 202 50 162 50 162 0 212 0 162 0 162 100"/><path class="c" d="M238 100 238 0 238 100"/><path class="c" d="M280 100 264 84 264 16 280 0 306 0 322 16 306 0 280 0 264 16 264 84 280 100 306 100 322 84"/><path class="c" d="M348 100 348 50 390 50 348 50 348 0 402 0 348 0 348 100 402 100"/></svg><div class="jb"><h4>Lake Bowl and Papa&#39;s office addition</h4><p>On our commercial list with Staples in Moses Lake and Discount Tire in Wenatchee.</p></div>
+ <fieldset><legend>What does it need?</legend><label class="ck"><input type="checkbox" value="Tenant build out"><span>Tenant build out</span></label><label class="ck"><input type="checkbox" value="Office lighting"><span>Office lighting</span></label><label class="ck"><input type="checkbox" value="Computer circuits"><span>Computer circuits</span></label><label class="ck"><input type="checkbox" value="HVAC wiring"><span>HVAC wiring</span></label><label class="ck"><input type="checkbox" value="Panel replacement"><span>Panel replacement</span></label><label class="ck"><input type="checkbox" value="OSHA corrections"><span>OSHA corrections</span></label></fieldset>
+ <a class="btn go" href="#ask" data-go>Start this project</a></div></li>
+</ol>
+</div></section>
+
+<section class="out"><div class="in"><h2>Something is down right now?</h2><a class="num" href="tel:+15097658614">(509) 765-8614</a><p>24 hour emergency service. Emergency fees may apply.</p></div></section>
+
+<section class="shop" id="shop"><div class="in">
+ <h2>Started in Ephrata. Working out of Moses Lake.</h2>
+ <div><p>J &amp; M Electric was founded in Ephrata in 1951. Present management bought it in 1979, and the shop is on South Lasco Lane in Moses Lake.</p><p>Behind every job: a three-bay warehouse, service vans and light trucks, a heavy-duty line truck and several job trailers. Jobs take anywhere from one electrician to many.</p><p>Licensed, and bonded in excess of $1 million.</p></div>
+ <figure><picture><source srcset="assets/cabinet.avif" type="image/avif"><img src="assets/cabinet.webp" width="562" height="421" loading="lazy" alt="Open control cabinet full of new wiring, standing outdoors at a job site"></picture><figcaption>A control cabinet going in on the job.</figcaption></figure>
+ <blockquote>"Work in the field takes priority to administrative duties so that we may provide our customers with the highest quality and most timely service."</blockquote>
+</div></section>
+
+<section class="ask" id="ask"><div class="in">
+ <div><h2>Tell us about your project.</h2><a class="ph2" href="tel:+15097658614">(509) 765-8614</a><p>500 South Lasco Lane<br>Moses Lake, WA 98837</p><p>Fax (509) 766-9939</p></div>
+ <form novalidate><label>What do you need?<textarea name="job" id="job"></textarea></label><label>Your name<input name="name" autocomplete="name"></label><label>Your phone<input name="phone" type="tel" autocomplete="tel"></label><button class="btn dk">Send it to the shop</button><p class="said" role="status"></p></form>
+</div></section>
+</main>
+<footer><span>J &amp; M Electric, Inc.</span><span>500 South Lasco Lane, Moses Lake, WA 98837</span><span>Commercial, industrial and residential</span></footer>
+<div class="bar"><a href="tel:+15097658614">Call (509) 765-8614</a><a href="#panel">Start a project</a></div>
+<script defer src="assets/lib/gsap.min.js"></script>
+<script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+addEventListener('DOMContentLoaded',()=>{
+const R=document.documentElement,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if(!window.gsap||!window.ScrollTrigger||!document.createElement('canvas').getContext('2d'))R.classList.remove('cine');
+const cine=R.classList.contains('cine');
+const nav=$('#nav'),tg=$('.nav-toggle'),open=v=>{nav.classList.toggle('on',v);tg.setAttribute('aria-expanded',v);tg.setAttribute('aria-label',v?'Close menu':'Open menu')};
+tg.onclick=()=>open(!nav.classList.contains('on'));$$('.nav-links a').forEach(a=>a.addEventListener('click',()=>open(false)));addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('on')){open(false);tg.focus()}});
+/* the message fills itself until the visitor types */
+const job=$('#job');let typed=false;job.addEventListener('input',()=>typed=job.value.trim()!=='');
+const fill=t=>{if(!typed)job.value=t};
+addEventListener('click',e=>{const a=e.target.closest('[data-ask]');if(a)fill(a.dataset.ask+'.')});
+$('form').addEventListener('submit',e=>{e.preventDefault();$('.said').textContent='This is a preview, so the form is not connected yet. Call (509) 765-8614.'});
+/* pick a building: its job, its checklist, one message */
+const K=$$('.kinds li'),big=matchMedia('(min-width:900px)');
+const mark=l=>K.forEach(x=>{const on=x===l;x.classList.toggle('on',on);x.querySelector('.kb').setAttribute('aria-expanded',on)});
+const fit=()=>{if(big.matches){if(!K.some(x=>x.classList.contains('on')))mark(K[0])}else if(!$('.kinds.used'))mark(null)};big.addEventListener('change',fit);fit();
+const note=()=>{const l=K.find(x=>x.classList.contains('on')),w=[...l.querySelectorAll('input:checked')].map(x=>x.value.replace(/^(?!HVAC|OSHA|DC)./,c=>c.toLowerCase()));
+ fill('We have a project at '+l.dataset.m+'.'+(w.length?' We need: '+w.join(', ')+'.':''))};
+K.forEach(l=>{const b=l.querySelector('.kb');b.onclick=()=>{if(l.classList.contains('on'))return;const y=b.getBoundingClientRect().top;
+  mark(l);K.forEach(x=>x.classList.toggle('new',x===l));$('.kinds').classList.add('used');
+  const d=b.getBoundingClientRect().top-y;if(Math.abs(d)>1)scrollBy({top:d,behavior:'instant'});if(!big.matches)scrollBy({top:b.getBoundingClientRect().top-nav.offsetHeight-14,behavior:cine?'smooth':'instant'});note()};
+ l.addEventListener('change',note);l.querySelector('[data-go]').addEventListener('click',note)});
+const bar=$('.bar');let near=false;const bs=()=>bar.classList.toggle('on',scrollY>innerHeight*.12&&!near);
+new IntersectionObserver(e=>{near=e[0].isIntersecting;bs()},{rootMargin:'0px 0px -15% 0px'}).observe($('#ask'));addEventListener('scroll',bs,{passive:true});bs();
+if(!cine)return;
+gsap.registerPlugin(ScrollTrigger);
+const stage=$('.stage'),cv=$('.wire'),c=cv.getContext('2d'),hero=$('.hero'),pull=$('.pull'),arts=$$('.job'),h1=$('.hero h1');
+const words=[hero,...arts].map(el=>{const sv=el.querySelector('.word');return{w:+sv.style.getPropertyValue('--w')-20,parts:[...sv.children].map(p=>({g:p.classList.contains('g'),pts:p.getAttribute('d').slice(1).split(' ').map(Number)}))}});
+const probe=document.createElementNS('http://www.w3.org/2000/svg','path');
+const NW=words.length;let W,H,D,wide,cells,segs,segsZ,ends,cams,total;
+const st={L:0,x:0,y:0,s:1,lit:Array(NW).fill(0),a:Array(NW).fill(0)};st.a[0]=1;
+let scene=0,pick=-1;
+const seg=(d,o)=>{probe.setAttribute('d',d);const len=probe.getTotalLength();const p={...o,p:new Path2D(d),len,at:total,el:null,d};total+=len*(o.g?1:.6);p.to=total;segs.push(p)};
+/* right-angle runs with bent corners, the way conduit goes */
+const run=(P,r)=>{let d=`M${P[0]}`;for(let i=1;i<P.length-1;i++){const a=P[i-1],b=P[i],e=P[i+1],l1=Math.hypot(b[0]-a[0],b[1]-a[1]),l2=Math.hypot(e[0]-b[0],e[1]-b[1]),q=Math.min(r,l1/2,l2/2);if(!q)continue;d+=`L${b[0]-(b[0]-a[0])/l1*q},${b[1]-(b[1]-a[1])/l1*q}Q${b[0]},${b[1]} ${b[0]+(e[0]-b[0])/l2*q},${b[1]+(e[1]-b[1])/l2*q}`}return d+`L${P[P.length-1]}`};
+const lay=()=>{W=stage.clientWidth;H=stage.clientHeight;wide=W>=900;D=Math.min(devicePixelRatio||1,W<769?2:1.75);cv.width=W*D;cv.height=H*D;
+ const navH=nav.offsetHeight,pad=parseFloat(getComputedStyle(h1.parentNode).left)||20,cols=wide?3:2,rows=6/cols;
+ const cw=wide?Math.min(562,W*.42,(H-navH-150)*1.02):Math.min(W-pad*2,(H-navH-330)*.98,562),wh=wide?cw*.30:cw*.31,g=wide?34:26,ph=cw*.582,ch=wh+g+ph,gx=wide?110:52,gy=wide?84:52,m=wide?26:13;
+ /* hero word */
+ const hb=h1.getBoundingClientRect(),sb=stage.getBoundingClientRect(),hy=hb.bottom-sb.top+(wide?H*.055:H*.05),hh=Math.min((W-pad*2-16)/words[0].w*100,wide?H*.4:H*.25);
+ cells=[{x:0,y:0,k:hh/100,w:words[0].w*hh/100,wh:hh}];
+ const HX=pad+8,HY=hy;const off=hh+(wide?420:360);
+ for(let i=1;i<NW;i++){const q=i-1,col=q%cols,row=q/cols|0,k=Math.min(wh/100,cw/(words[i].w));cells.push({x:col*(cw+gx),y:off+row*(ch+gy),k,w:words[i].w*k,wh:k*100,top:wh-k*100,row,col})}
+ stage.style.setProperty('--low',hy+hh+(wide?H*.06:H*.045)-hero.offsetTop+'px');
+ /* wire */
+ segs=[];total=0;ends=[];
+ const T=(i,x,y)=>[cells[i].x+x*cells[i].k,cells[i].y+(cells[i].top||0)+y*cells[i].k];
+ let prev=[-HX-40,cells[0].wh];
+ for(let i=0;i<NW;i++){const C=cells[i],pt=words[i].parts,f=T(i,pt[0].pts[0],pt[0].pts[1]),r=wide?26:15;let P;
+  if(i===0)P=[prev,f];
+  else{const q=cells[i-1],xr=q.x+(i===1?q.w:cw)+m,xl=C.x-m,by=i===1?q.y+q.wh+(wide?90:70):q.y+ch+gy*.36;P=[prev,[xr,prev[1]],[xr,by],[xl,by],[xl,f[1]],f]}
+  seg(run(P,r),{i,g:false,w:wide?6:5});
+  pt.forEach(p=>{let d='';for(let j=0;j<p.pts.length;j+=2)d+=(j?'L':'M')+T(i,p.pts[j],p.pts[j+1]);seg(d,{i,g:p.g,w:p.g?C.k*8.6:C.k*3})});
+  const l=pt[pt.length-1].pts;prev=T(i,l[l.length-2],l[l.length-1]);ends.push(total)}
+ segsZ=segs.slice().sort((a,b)=>a.i-b.i||a.g-b.g);
+ /* cameras: hero, one per job, then all six */
+ cams=[{x:-HX,y:-HY,s:1}];
+ const top=wide?navH+(H-navH-ch)/2+4:navH+Math.max(20,(H-navH-58-ch-236)*.5);
+ for(let i=1;i<NW;i++)cams.push({x:cells[i].x-(wide?pad+10:(W-cw)/2),y:cells[i].y-top,s:1});
+ const px=cw+gx,py=ch+gy,av=H-navH-(wide?170:58+104),s=Math.min((W-(wide?pad*2:0))/(cols*px),av/(rows*py)),oy=navH+(wide?24:12)+(av-s*rows*py)/2;
+ cams.push({x:-gx/2-(W/s-cols*px)/2,y:off-gy*.4-oy/s,s});
+ stage.style.setProperty('--txy',(wide?top+wh*.1:top+ch+26)+'px');stage.style.setProperty('--txx',pad+10+cw+Math.max(70,W*.06)+'px');stage.style.setProperty('--pully',navH+(wide?24:12)+av+(wide?16:4)+'px');
+ arts.forEach((a,q)=>{const C=cells[q+1],p=a.querySelector('.ph');p.style.width=cw+'px';p.style.height=ph+'px';C.px=C.x;C.py=C.y+wh+g;C.el=p;const z=cams[NW],b=a.querySelector('.hit');b.style.cssText=`left:${(C.x-m-z.x)*s}px;top:${(C.y-8-z.y)*s}px;width:${(cw+m*2)*s}px;height:${(ch+16)*s}px`});
+ paint()};
+const col={dk:'oklch(.36 .09 44)',md:'oklch(.62 .13 48)',hi:'oklch(.86 .09 62)',core:'oklch(.97 .05 88)',amb:'oklch(.80 .15 68)',gl:'oklch(.70 .17 58)'};
+const GL=11;let dirty=true;const paint=()=>dirty=true;
+const draw=()=>{if(!dirty)return;dirty=false;
+ c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);c.setTransform(D*st.s,0,0,D*st.s,-st.x*st.s*D,-st.y*st.s*D);c.lineCap='round';c.lineJoin='round';
+ let tip=null;
+ const pass=(S,w,color,al,dx=0)=>{c.lineWidth=w;c.strokeStyle=color;c.globalAlpha=al;if(dx)c.translate(-dx,-dx);c.stroke(S.p);if(dx)c.translate(dx,dx)};
+ for(const S of segsZ){if(st.L<=S.at)continue;const A=st.a[S.i];if(A<.01)continue;let f=(st.L-S.at)/(S.to-S.at);if(f>.998)f=1;
+  c.setLineDash(f<1?[S.len*f,1e5]:[]);if(f<1)tip={S,f,A};
+  const q=S.g?st.lit[S.i]:0,w=S.w/Math.min(1,Math.sqrt(st.s)*1.12);
+  if(q<.98){pass(S,w,col.dk,A);pass(S,w*.66,col.md,A);pass(S,w*.2,col.hi,A,w*.17)}
+  if(q>.01){c.globalCompositeOperation='lighter';for(let g=0;g<GL;g++)pass(S,w*(1.5+4.6*(g/(GL-1))**1.25),col.gl,A*q*(.5/GL)*(1.25-g/(GL-1)));c.globalCompositeOperation='source-over';pass(S,w*.98,col.amb,A*q);pass(S,w*.56,col.core,A*q)}}
+ c.setLineDash([]);
+ if(tip){probe.setAttribute('d',tip.S.d);const p=probe.getPointAtLength(tip.S.len*tip.f),r=(wide?46:34)/st.s,g=c.createRadialGradient(p.x,p.y,0,p.x,p.y,r);g.addColorStop(0,'oklch(.98 .05 88/.95)');g.addColorStop(.14,'oklch(.85 .14 72/.6)');g.addColorStop(1,'oklch(.7 .17 58/0)');c.globalAlpha=tip.A;c.globalCompositeOperation='lighter';c.fillStyle=g;c.beginPath();c.arc(p.x,p.y,r,0,7);c.fill();c.globalCompositeOperation='source-over'}
+ c.globalAlpha=1;
+ arts.forEach((a,q)=>{const C=cells[q+1],i=q+1,al=st.a[i]*(st.L>=segs.find(s=>s.i===i).to?1:0);C.el.style.visibility=al>.01?'visible':'hidden';C.el.style.opacity=al;C.el.style.transform=`translate3d(${(C.px-st.x)*st.s}px,${(C.py-st.y)*st.s}px,0) scale(${st.s})`;C.el.style.setProperty('--dk',(1-st.lit[i])*.86)})};
+/* lights come on the way old fixtures do: catch, drop, hold */
+const lamp=i=>{if(lamp[i])return;lamp[i]=1;gsap.timeline({onUpdate:paint}).to(st.lit,{[i]:.75,duration:.06}).to(st.lit,{[i]:.2,duration:.09}).to(st.lit,{[i]:.9,duration:.05}).to(st.lit,{[i]:.55,duration:.12}).to(st.lit,{[i]:1,duration:.4,ease:'power2.out'})};
+const say=()=>{hero.classList.toggle('on',scene===0);pull.classList.toggle('on',scene===4&&pick<0);stage.classList.toggle('all',scene===4&&pick<0);stage.classList.toggle('picked',pick>0);arts.forEach((a,q)=>{const on=pick>0?q+1===pick:scene===q+1&&scene<4;a.querySelector('.tx').classList.toggle('on',on)})};
+const tgt=()=>pick>0?pick:scene===4?NW:scene;
+let mv,dr;
+const go=()=>{const k=tgt(),z=cams[k],all=k===NW,first=all&&st.L<ends[NW-1]-1;say();mv&&mv.kill();
+ const cur=Math.hypot(z.x-st.x,z.y-st.y)>5||Math.abs(z.s-st.s)>.01;
+ mv=gsap.timeline({onUpdate:paint}).to(st,{x:z.x,y:z.y,s:z.s,duration:cur?1.15:.01,ease:'power3.inOut'},0);
+ st.a.forEach((v,i)=>{const on=i===k||all?1:0;mv.to(st.a,{[i]:on,duration:on?.35:.38},on?.1:.08)});
+ const need=all?ends[NW-1]:ends[k];
+ if(st.L<need){dr&&dr.kill();const d=need-st.L;dr=gsap.to(st,{L:need,duration:first?1.9:Math.min(1.35,.45+d/2600),ease:first?'power1.inOut':'power2.inOut',delay:first?.25:0,onUpdate(){ends.forEach((e,i)=>{if(st.L>=e-2)lamp(i)});paint()},onComplete(){ends.forEach((e,i)=>{if(st.L>=e-2)lamp(i)})}})}};
+const snap=()=>{lay();const z=cams[tgt()];const f=st.L/(snap.t||total);if(snap.t)st.L=f*total;snap.t=total;mv&&mv.kill();Object.assign(st,z);st.a=st.a.map((v,i)=>i===tgt()||tgt()===NW?1:0);paint()};
+snap();let rw=W;addEventListener('resize',()=>{if(innerWidth!==rw||Math.abs(stage.clientHeight-H)>2){rw=innerWidth;snap();if(st.L<ends[Math.min(tgt(),NW-1)])go()}});
+document.fonts&&document.fonts.ready.then(()=>{snap();go()});
+const at=p=>p<.13?0:p<.36?1:p<.59?2:p<.81?3:4;
+ScrollTrigger.create({trigger:'.run',start:'top top',end:'bottom bottom',onUpdate(s){const i=at(s.progress);if(i===scene)return;scene=i;pick=-1;go()}});
+arts.forEach((a,q)=>{a.querySelector('.hit').onclick=()=>{pick=q+1;go();setTimeout(()=>a.querySelector('.back').focus({preventScroll:true}),900)};a.querySelector('.back').onclick=()=>{pick=-1;go();setTimeout(()=>a.querySelector('.hit').focus({preventScroll:true}),900)}});
+gsap.ticker.add(draw);
+});
+</script>
+</body>
+</html>
